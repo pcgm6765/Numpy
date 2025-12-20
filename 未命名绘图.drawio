@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Safari/605.1.15" version="29.2.4">
   <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
-    <mxGraphModel dx="1013" dy="684" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1216" dy="821" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
@@ -212,6 +212,71 @@
         </mxCell>
         <mxCell id="E7B8WTNBmWSDeyN2S6Yu-38" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Reshaping and Resizing" vertex="1">
           <mxGeometry height="30" width="150" x="920" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-39" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="定義一陣列" vertex="1">
+          <mxGeometry height="60" width="100" x="110" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-40" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="進行布林運算" vertex="1">
+          <mxGeometry height="50" width="100" x="110" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-41" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="E7B8WTNBmWSDeyN2S6Yu-39" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="E7B8WTNBmWSDeyN2S6Yu-40" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="520" as="sourcePoint" />
+            <mxPoint x="400" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-42" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="將布林值轉成真值" vertex="1">
+          <mxGeometry height="50" width="115" x="20" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-43" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="將陣列中符合條件之元素進行分類" vertex="1">
+          <mxGeometry height="50" width="115" x="180" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-44" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="E7B8WTNBmWSDeyN2S6Yu-40" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="E7B8WTNBmWSDeyN2S6Yu-42" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="680" />
+              <mxPoint x="78" y="680" />
+            </Array>
+            <mxPoint x="350" y="700" as="sourcePoint" />
+            <mxPoint x="400" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-45" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="E7B8WTNBmWSDeyN2S6Yu-40" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="E7B8WTNBmWSDeyN2S6Yu-43" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="680" />
+              <mxPoint x="238" y="680" />
+            </Array>
+            <mxPoint x="350" y="700" as="sourcePoint" />
+            <mxPoint x="400" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-46" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=25;" value="" vertex="1">
+          <mxGeometry height="320" width="320" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-47" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Boolean Array" vertex="1">
+          <mxGeometry height="30" width="90" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-48" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="定義陣列之資料型態" vertex="1">
+          <mxGeometry height="60" width="100" x="404" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-49" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="以資料型態定義一陣列" vertex="1">
+          <mxGeometry height="50" width="100" x="404" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-50" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="E7B8WTNBmWSDeyN2S6Yu-48" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="E7B8WTNBmWSDeyN2S6Yu-49" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="594" y="730" as="sourcePoint" />
+            <mxPoint x="644" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-51" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;opacity=25;" value="" vertex="1">
+          <mxGeometry height="210" width="216" x="344" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-52" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="E7B8WTNBmWSDeyN2S6Yu-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="E7B8WTNBmWSDeyN2S6Yu-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E7B8WTNBmWSDeyN2S6Yu-53" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Structure Numpy Array" vertex="1">
+          <mxGeometry height="50" width="70" x="344" y="470" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
